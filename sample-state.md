@@ -2,30 +2,38 @@
 
 {
   entities: {
+    comments: {
+      1: {
+        id: 1,
+        observerId: 2,
+        observationId: 2
+        body: "cool observation!"
+      }
+    },
     observations: {
       1: {
         id: 1,
         taxa: "Life",
         observerId: 2,
-        oberservationPhotoId: [1],
+        photoId: [1],
       },
       2: {
         id: 2,
         taxa: "Canis lupus",
         observerId: 1,
-        oberservationPhotoId: [2, 3],
+        photoId: [2, 3],
       },
       3: {
         id: 3,
         taxa: "Orcinus orca",
         observerId: 1,
-        oberservationPhotoId: [4, 5],
+        photoId: [4, 5],
       }
       4: {
         id: 3,
         taxa: "Geospiza",
         observerId: 1,
-        oberservationPhotoId: [6],
+        photoId: [6],
       }
     },
     users: {
@@ -33,14 +41,16 @@
         id: 1,
         username: "CharlesDarwin",
         observationIds: [2, 3, 4],
+        photoIds: [2, 3, 4, 5, 6],
       },
       2: {
         id: 2,
         username: "MajesticCorgi",
         observationIds: [1],
+        photoIds: [1],
       },
     },
-    observationPhotos: {
+    photos: {
       1: {
         id: 1,
         photo: photo1.jpeg,
@@ -49,7 +59,7 @@
       },
       2: {
         id: 2,
-        photo: photo2.jpeg,
+        oberservationPphoto: photo2.jpeg,
         observationId: 2,
         observerId: 2,
       }
