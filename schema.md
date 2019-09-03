@@ -10,16 +10,26 @@
 | `session_token` | string | not null, indexed, unique |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-- index on username
-- index on email
-- index on session token
+- index on username, unique: true
+- index on email, unique: true
+- index on session token, unique: true
 
 ## observations
 | column name | data type | details |
 | --- | ---| --- |
-| `taxa` | 
+| `id` | integer | not null, primary key |
+| `observerId` | 
+| `taxa` | string | not null, indexed |
+| `observationPhotos | string | 
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+- 
 
-## observationPhotos
+## photos
 | column name | data type | details |
 | --- | ---| --- |
-
+| `id` | integer | not null, primary key |
+| `observationId` | integer | not null, indexed, foreign key |
+| `observerId` | integer | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
