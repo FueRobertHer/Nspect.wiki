@@ -18,12 +18,12 @@
 | column name | data type | details |
 | --- | ---| --- |
 | `id` | integer | not null, primary key |
-| `observerId` | 
+| `observerId` | integer | not null, indexed |
 | `taxa` | string | not null, indexed |
-| `observationPhotos | string | 
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-- 
+- observerId references `users`
+- index on observerId
 
 ## photos
 | column name | data type | details |
@@ -31,5 +31,22 @@
 | `id` | integer | not null, primary key |
 | `observationId` | integer | not null, indexed, foreign key |
 | `observerId` | integer | not null, indexed, foreign key |
+| `img_url` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+- observerId references `users`
+- index on observerId
+- index on observationId
+
+## comments
+| column name | data type | details |
+| --- | ---| --- |
+| `id` | integer | not null, primary key |
+| `observationId` | integer | not null, indexed, foreign key |
+| `observerId` | integer | not null, indexed, foreign key |
+| `body` | text | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+- observerId references `users`
+- index on observerId
+- index on observationId
