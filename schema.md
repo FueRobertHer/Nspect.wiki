@@ -11,42 +11,42 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - index on username, unique: true
-- index on email, unique: true
-- index on session token, unique: true
+- index on `email, unique: true`
+- index on `session_token, unique: true`
 
 ## observations
 | column name | data type | details |
 | --- | ---| --- |
 | `id` | integer | not null, primary key |
-| `observerId` | integer | not null, indexed |
+| `observer_id` | integer | not null, indexed |
 | `taxa` | string | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-- observerId references `users`
-- index on observerId
+- `observer_id` references `users`
+- index on `observer_id`
 
 ## photos
 | column name | data type | details |
 | --- | ---| --- |
 | `id` | integer | not null, primary key |
-| `observationId` | integer | not null, indexed, foreign key |
-| `observerId` | integer | not null, indexed, foreign key |
+| `observation_id` | integer | not null, indexed, foreign key |
+| `observer_id` | integer | not null, indexed, foreign key |
 | `img_url` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-- observerId references `users`
-- index on observerId
-- index on observationId
+- `observer_id` references `users`
+- index on `observer_id`
+- index on `observation_id`
 
 ## comments
 | column name | data type | details |
 | --- | ---| --- |
 | `id` | integer | not null, primary key |
-| `observationId` | integer | not null, indexed, foreign key |
-| `observerId` | integer | not null, indexed, foreign key |
+| `observation_id` | integer | not null, indexed, foreign key |
+| `observer_id` | integer | not null, indexed, foreign key |
 | `body` | text | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-- observerId references `users`
-- index on observerId
-- index on observationId
+- observer_id references `users`
+- index on `observer_id`
+- index on `observation_id`
