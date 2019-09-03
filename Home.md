@@ -1,5 +1,5 @@
 Welcome to the iNat-clone wiki!
 
-- Schema
-- Sample State
+- [Sample State](https://github.com/FueRobertHer/iNat-clone/wiki/sample-state)
+- [Schema](https://github.com/FueRobertHer/iNat-clone/wiki/schema)
 - 
