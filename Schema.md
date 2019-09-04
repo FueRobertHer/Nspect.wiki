@@ -1,6 +1,6 @@
 # Database schema
 
-## users
+## `users`
 | column name | data type | details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
@@ -15,7 +15,7 @@
 - index on `email, unique: true`
 - index on `session_token, unique: true`
 
-## observations
+## `observations`
 | column name | data type | details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
@@ -25,7 +25,7 @@
 - `observer_id` references `users`
 - index on `observer_id`
 
-## identifications
+## `identifications`
 | column name | data type | details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
@@ -38,7 +38,7 @@
 - index on `observer_id`
 - index on `observation_id`
 
-## photos
+## `photos`
 | column name | data type | details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
@@ -51,7 +51,7 @@
 - index on `observer_id`
 - index on `observation_id`
 
-## comments
+## `comments`
 | column name | data type | details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
