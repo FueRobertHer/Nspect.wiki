@@ -2,12 +2,13 @@
 
 ## users
 | column name | data type | details |
-| --- | ---| --- |
+| --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `username` | string | not null, indexed, unique |
 | `email` | string | not null, indexed, unique |
 | `password_digest` | string | not null |
 | `session_token` | string | not null, indexed, unique |
+| `description` | text | |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - index on `username, unique: true`
@@ -16,18 +17,31 @@
 
 ## observations
 | column name | data type | details |
-| --- | ---| --- |
+| --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `observer_id` | integer | not null, indexed |
-| `taxa` | string | not null, indexed |
+| `location` | string | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - `observer_id` references `users`
 - index on `observer_id`
 
+## identifications
+| column name | data type | details |
+| --- | --- | --- |
+| `id` | integer | not null, primary key |
+| `observation_id` | integer | not null, indexed, foreign key |
+| `observer_id` | integer | not null, indexed |
+| `guess` | string | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+- `observer_id` references `users`
+- index on `observer_id`
+- index on `observation_id`
+
 ## photos
 | column name | data type | details |
-| --- | ---| --- |
+| --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `observation_id` | integer | not null, indexed, foreign key |
 | `observer_id` | integer | not null, indexed, foreign key |
@@ -40,13 +54,13 @@
 
 ## comments
 | column name | data type | details |
-| --- | ---| --- |
+| --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `observation_id` | integer | not null, indexed, foreign key |
 | `observer_id` | integer | not null, indexed, foreign key |
 | `body` | text | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-- observer_id references `users`
+- `observer_id` references `users`
 - index on `observer_id`
 - index on `observation_id`
