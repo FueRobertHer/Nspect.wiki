@@ -1,6 +1,6 @@
 # MVP List
 
-Nspect, an iNaturalist clone, is a social media/citizen science application that allows users to publicly share observations including location and media evidence that can be viewed and liked by other users.
+Nspect, an iNaturalist clone, is a social media/citizen science web application that allows users to publicly share observations including location and media evidence that can be viewed and identified by other users.
 
 ### 1. Hosting on Heroku
 ### 2. New account creation, login, and guest/demo login (11/09/2019, 2 days)
