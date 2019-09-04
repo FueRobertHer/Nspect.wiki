@@ -11,12 +11,12 @@ Nspect, an iNaturalist clone, is a social media/citizen science application that
 - Logged in users can create observations
 - Users can view a list observations
 - Logged in users can edit existing observations
-### 4. Likes (11/13/2019, 2 days)
-Logged in users can 'like' chirps
-The like count is displayed for each chirp
-### 5. Dashboard and Profile (04/11/2018, 1 day)
-Users have a private dashboard of other user's chirps
-Users have a public profile of their own chirps
-### 6. Search Users (04/12/2018, 1 day)
-Users can search for other users through text to see that user's profile
-### 7. Production README (04/13/2018, 0.5 days)
+### 4. Identifications (11/13/2019, 2 days)
+- Logged in users can 'identify' an observation
+- The top identification count is displayed for each observation
+### 5. Dashboard and Profile (11/15/2019, 1 day)
+- Users have a private dashboard of other user's observations
+- Users have a public profile of their own observations
+### 6. Search Users (11/16/2019, 1 day)
+- Users can search for other users through text to see that user's profile
+### 7. Production README (1 day)
