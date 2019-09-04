@@ -6,7 +6,7 @@ Nspect, an iNaturalist clone, is a social media/citizen science application that
 ### 2. New account creation, login, and guest/demo login (11/09/2019, 2 days)
 - Users can sign up, sign in, log out
 - Users can use a demo login to try the site
-- Users can't use certain features without logging in (creating chirps & likes)
+- Users can't use certain features without logging in (creating observations & identifications)
 ### 3. Observations (11/11/2019, 2 days)
 - Logged in users can create observations
 - Users can view a list observations
