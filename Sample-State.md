@@ -41,24 +41,28 @@
         id: 1,
         observerId: 2,
         identificationId: [1],
+        commentId: [],
         photoId: [1],
       },
       2: {
         id: 2,
         observerId: 1,
         identificationId: [2, 5],
+        commentId: [1],
         photoId: [2, 3],
       },
       3: {
         id: 3,
         observerId: 1,
         identificationId: [3],
+        commentId: [],
         photoId: [4, 5],
       }
       4: {
         id: 3,
         observerId: 1,
         identificationId: [4],
+        commentId: [],
         photoId: [6],
       }
     },
@@ -66,6 +70,7 @@
       1: {
         id: 1,
         username: "CharlesDarwin",
+        description: " A naturalist, geologist and biologist",
         observationIds: [2, 3, 4],
         photoIds: [2, 3, 4, 5, 6],
         identificationId: [2, 3, 4],
@@ -73,6 +78,7 @@
       2: {
         id: 2,
         username: "MajesticCorgi",
+        description: "A good boi"
         observationIds: [1],
         identificationId: [1, 5],
         photoIds: [1],
