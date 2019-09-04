@@ -10,29 +10,55 @@
         body: "cool observation!"
       }
     },
+    identifications: {
+      1: {
+        id: 1,
+        observationId: 1,
+        observerId: 2,
+        guess: "Life",
+      },
+      2: {
+        id: 2,
+        observationId: 2,
+        observerId: 1,
+        guess: "Canis Lupus",
+      },
+      3: {
+        id: 3,
+        observationId: 3,
+        observerId: 2,
+        guess: "Orcinus orca",
+      },
+      4: {
+        id: 4,
+        observationId: 4,
+        observerId: 2,
+        guess: "Geospiza",
+      },
+    }
     observations: {
       1: {
         id: 1,
-        taxa: "Life",
         observerId: 2,
+        identificationId: [1],
         photoId: [1],
       },
       2: {
         id: 2,
-        taxa: "Canis lupus",
         observerId: 1,
+        identificationId: [2, 5],
         photoId: [2, 3],
       },
       3: {
         id: 3,
-        taxa: "Orcinus orca",
         observerId: 1,
+        identificationId: [3],
         photoId: [4, 5],
       }
       4: {
         id: 3,
-        taxa: "Geospiza",
         observerId: 1,
+        identificationId: [4],
         photoId: [6],
       }
     },
@@ -42,11 +68,13 @@
         username: "CharlesDarwin",
         observationIds: [2, 3, 4],
         photoIds: [2, 3, 4, 5, 6],
+        identificationId: [2, 3, 4],
       },
       2: {
         id: 2,
         username: "MajesticCorgi",
         observationIds: [1],
+        identificationId: [1, 5],
         photoIds: [1],
       },
     },
@@ -59,7 +87,7 @@
       },
       2: {
         id: 2,
-        oberservationPphoto: photo2.jpeg,
+        photo: photo2.jpeg,
         observationId: 2,
         observerId: 2,
       }
@@ -95,7 +123,7 @@
     login: ["incorrect username/password combination"],
     observationForm: ["Observation must have a taxa"],
   },
-  session: { currentUserId: 8 }
+  session: { currentUserId: 2 }
 }
 
 ```
