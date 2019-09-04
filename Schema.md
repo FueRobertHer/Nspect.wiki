@@ -20,7 +20,6 @@
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `observer_id` | integer | not null, indexed |
-| `location` | string | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - `observer_id` references `users`
