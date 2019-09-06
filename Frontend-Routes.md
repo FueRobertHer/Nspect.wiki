@@ -28,7 +28,7 @@ The following routes, defined in App, will render components between Header and 
   - `ChirpIndex`
     - `ChirpIndexItem`
 - `/observation/upload`
-  - ObservationForm
+  - `ObservationForm`
 - `/observations/`
   - `Map`
   - `ObservationIndex`
