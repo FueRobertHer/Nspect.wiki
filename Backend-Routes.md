@@ -4,8 +4,8 @@
 - `GET / StaticPagesController#root`
 
 ## API Endpoints
+
 ### `Users`
-- `GET /api/users`
 - `POST /api/users` - sign up
 - `PATCH /api/users/:id` - edit user
 
@@ -21,8 +21,11 @@
 - `DELETE /api/observation/:id` - removes an observation
 
 ### `Identifications`
-- `GET /api/observations/:id/` - returns relevant identification (filtered by `data`/`params`) *not sure if needed*
-- `GET /api/observations/:id/` - returns observation *not sure if needed*
-- `POST /api/observations/:id/` - creates an observation
-- `PATCH /api/observation/:id/` - edit an observation
-- `DELETE /api/observation/:id/` - removes an observation
+- `POST /api/observations/:id/identifications` - creates an identification for an observation
+- `PATCH /api/identifications/:id` - edit an identification
+- `DELETE /api/identifications/:id` - removes an identification
+
+### `Comments`
+- `POST /api/observation/:id/comments` - creates a comment on an observation
+- `PATCH /api/observation/:id` - edit a comment
+- `DELETE /api/comments/:id` - removes a comment
