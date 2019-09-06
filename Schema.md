@@ -44,7 +44,7 @@
 | `id` | integer | not null, primary key |
 | `observation_id` | integer | not null, indexed, foreign key |
 | `observer_id` | integer | not null, indexed, foreign key |
-| `img_url` | string | not null |
+| `img_url` ??? | ??? | not null | 
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - `observer_id` references `users`
@@ -63,3 +63,26 @@
 - `observer_id` references `users`
 - index on `observer_id`
 - index on `observation_id`
+
+## `subscriptions`
+| column name | data type | details |
+| --- | --- | --- |
+| `id` | integer | not null, primary key |
+| `subscriber_id` | integer | not null, indexed, foreign key, unique |
+| `other_user_id` | integer | not null, indexed, foreign key, unique |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+- `subscriber_id` references `users`
+- `other_user_id` references `users`
+- index on `[:subscriber_id, :other_user_id], unique: true`
+
+## `favorites`
+| column name | data type | details |
+| --- | --- | --- |
+| `id` | integer | not null, primary key |
+| `user_id` | integer | not null, indexed, foreign key, unique |
+| `observation_id` | integer | not null, indexed, foreign key, unique |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+- `user_id` references `users`
+- index on `[:user_id, :observation_id], unique: true`
