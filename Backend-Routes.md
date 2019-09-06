@@ -6,6 +6,8 @@
 ## API Endpoints
 
 ### `Users`
+- `GET /api/users` - returns relevant users (filtered or unfiltered by `data`/`params`)
+- `Get /api/users/:id` - returns user
 - `POST /api/users` - sign up
 - `PATCH /api/users/:id` - edit user
 
