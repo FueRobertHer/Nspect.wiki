@@ -8,7 +8,7 @@
 | `email` | string | not null, indexed, unique |
 | `password_digest` | string | not null |
 | `session_token` | string | not null, indexed, unique |
-| `description` | text | |
+| `description` | text | default: " is a Nspetor" |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - index on `username, unique: true`
@@ -20,6 +20,9 @@
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `observer_id` | integer | not null, indexed |
+| `lat`| float | |
+| `lng`| float | |
+| `description`| text | |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - `observer_id` references `users`
